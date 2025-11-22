@@ -1,0 +1,215 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #191919;
+    font-family: "DM Sans", sans-serif;
+    color: #fff;
+}
+
+a {
+    text-decoration: none;
+    color: #fff;
+}
+
+ul {
+    list-style: none;
+}
+
+.header {
+    padding: 26px 0;
+}
+
+.container {
+    max-width: 1300px;
+    margin: auto;
+}
+
+.header-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu {
+    display: flex;
+    gap: 40px;
+}
+
+.menu li {
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 1.58824;
+}
+
+.main-wrapper,
+.artist-wrapper {
+    display: flex;
+    gap: 60px;
+}
+
+.main-img,
+.artist-img{
+    border-radius: 12px;
+    max-width: 650px;
+}
+
+.main-hd {
+    align-self: flex-end;
+    margin-bottom: 130px;
+}
+
+.main-title {
+    font-weight: 400;
+    font-size: 70px;
+    line-height: 1.25714;
+    letter-spacing: 0.05em;
+    margin-bottom: 90px;
+
+}
+
+.title span {
+    font-weight: 700;
+    font-size: 80px;
+    line-height: 1.1;
+    letter-spacing: 0.04em;
+}
+
+.music-platform {
+    padding: 0 22px;
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.music-logo {
+    margin-top: 16px;
+    display: flex;
+    gap: 18px;
+}
+
+.music-logo li {
+    transition: 200ms;
+    cursor: pointer;
+}
+
+.music-logo li:hover,
+.card-btn:hover,
+.episodes-bnt:hover {
+    transform: scale(1.2) translateY(-3px);
+}
+
+.episodes {
+    padding: 100px 0 160px;
+}
+
+.episodes-hd {
+    display: flex;
+    justify-content: space-between;
+    min-height: 100px;
+    margin-bottom: 40px;
+}
+
+.card-title,
+.episodes-title,
+.artist-title {
+    font-weight: 400;
+    font-size: 64px;
+    line-height: 1.1;
+    letter-spacing: 0.04em;
+    max-width: 610px;
+    margin-bottom: 28px;
+}
+
+.episodes-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+}
+
+.card {
+    display: flex;
+    gap: 52px;
+    border-radius: 32px;
+    min-height: 545px;
+    background-color: #000;
+    padding: 40px;
+}
+
+.card-info {
+    display: flex;
+    flex-direction: column;
+    padding-top: 8px;
+}
+
+.card-info a,
+.artist-info span {
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 1.58824;
+    color: #118da8;
+    margin-bottom: 18px;
+}
+
+.card-text,
+.artist-text {
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 1.5;
+    color: rgba(255, 255, 255, 0.7);
+    margin-bottom: 18px;
+}
+
+.mark {
+    border-radius: 6px;
+    width: fit-content;
+    background-color: #191919;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 1.5;
+    padding: 0 16px;
+    margin-bottom: 48px;
+}
+
+.episodes-bnt {
+    border-radius: 6px;
+    width: 178px;
+    height: 50px;
+    background-color: #118da8;
+    align-self: center;
+    transition: 200ms;
+    cursor: pointer;
+}
+
+.card-btn {
+    border-radius: 6px;
+    width: 208px;
+    height: 50px;
+    background-color: #118da8;
+    margin-top: auto;
+    transition: 200ms;
+    cursor: pointer;
+}
+
+.artist {
+    padding: 100px 0;
+}
+
+.arrow {
+    border-radius: 400px;
+    width: 112px;
+    height: 112px;
+    background-color: #118da8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.artist-text {
+    margin-bottom: 33px;
+}
+
