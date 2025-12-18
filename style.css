@@ -52,7 +52,7 @@ ul {
 }
 
 .main-img,
-.artist-img{
+.artist-img {
     border-radius: 12px;
     max-width: 650px;
 }
@@ -98,7 +98,8 @@ ul {
 
 .music-logo li:hover,
 .card-btn:hover,
-.episodes-bnt:hover {
+.episodes-bnt:hover,
+.form-btn:hover {
     transform: scale(1.2) translateY(-3px);
 }
 
@@ -115,7 +116,8 @@ ul {
 
 .card-title,
 .episodes-title,
-.artist-title {
+.artist-title,
+.form-title {
     font-weight: 400;
     font-size: 64px;
     line-height: 1.1;
@@ -130,7 +132,8 @@ ul {
     gap: 60px;
 }
 
-.card {
+.card,
+.form-wrapper {
     display: flex;
     gap: 52px;
     border-radius: 32px;
@@ -146,7 +149,8 @@ ul {
 }
 
 .card-info a,
-.artist-info span {
+.artist-info span,
+.form-wrapper span {
     font-weight: 400;
     font-size: 17px;
     line-height: 1.58824;
@@ -175,23 +179,22 @@ ul {
 }
 
 .episodes-bnt {
+    align-self: center;
+}
+
+.episodes-bnt,
+.card-btn,
+.form-btn {
     border-radius: 6px;
-    width: 178px;
+    width: 208px;
     height: 50px;
     background-color: #118da8;
-    align-self: center;
     transition: 200ms;
     cursor: pointer;
 }
 
 .card-btn {
-    border-radius: 6px;
-    width: 208px;
-    height: 50px;
-    background-color: #118da8;
     margin-top: auto;
-    transition: 200ms;
-    cursor: pointer;
 }
 
 .artist {
@@ -213,3 +216,101 @@ ul {
     margin-bottom: 33px;
 }
 
+.form {
+    padding: 100px 0;
+}
+
+.form-wrapper {
+    min-height: 385px;
+    padding: 60px;
+    justify-content: space-between;
+}
+
+.form-text {
+    max-width: 430px;
+}
+
+.form-title {
+    font-size: 72px;
+}
+
+.form-info {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-info input {
+    border: 1px solid #191919;
+    border-radius: 6px;
+    width: 522px;
+    height: 82px;
+    background: #191919;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 1.2;
+    color: rgba(255, 255, 255, 0.7);
+    padding: 20px;
+}
+
+.rating-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 100px 0;
+}
+
+.rating-item {
+    flex-grow: 1;
+    border-radius: 32px;
+    background: #000;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 50px;
+
+}
+
+.rating-item h4 {
+    max-width: 300px;
+    font-weight: 400;
+    font-size: 36px;
+    line-height: 1.2;
+}
+
+.rating-item p {
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 1.2;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.footer {
+    padding: 100px 0 115px;
+}
+
+.footer-wrapper {
+    display: flex;
+    gap: 16px;
+}
+
+.footer-logo {
+flex-basis: 35%;
+}
+
+.footer-social {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.footer-menu,
+.footer-info {
+    flex-basis: 14%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 1.58824;
+}
